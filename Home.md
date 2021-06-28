@@ -1,3 +1,3 @@
 Welcome to the Processing-WindowTemplate wiki!
 
-test
+[test](https://github.com/YutaSukekawa/Processing-WindowTemplate/wiki/test)
